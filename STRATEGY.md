@@ -1,26 +1,19 @@
-# Strategy
+# How this excuse was built
 
-## Approach
+The brief: a single line, no longer than 180 characters, in the router's own
+voice at the moment a download stalls at 99%.
 
-One line, at most 180 characters, spoken by the router at the instant a download hits 99% and drops. It has to be funny deadpan, with every word earning its place.
+First attempt (131 characters) ended with the router clocking out for the
+weekend. It read like any tired employee, nothing about it needed a router.
 
-## Why this shape
+The rewrite keeps the grievance — three walls, a microwave — then hides
+behind office procedure. The final percent needs management approval, and
+management turns out to be the router itself, red light blinking, away from
+its desk. That picture is the one every user has actually stared at.
 
-The router sounds like a put-upon employee with a real service record — three walls, a microwave — then hides behind bureaucracy: the last percent needs management, and management is itself, blinking red, on break.
-
-## Final line
+Final line, 147 characters:
 
 I hauled that file through three walls and past your microwave to 99%; the last 1% is management-only, and management is blinking red and on break.
 
-Character count: 147 (within the 180 limit).
-
-## Revision record
-
-- Draft 1 (131 characters): "I carried 99% of that file through three walls and your microwave; the last 1% is where I keep my weekends, and I just clocked out."
-- Ran `MAKEFUN_OUTPUT_DIR=/tmp/router-last-percent-out python3 main.py` and counted 131 characters from the output file.
-- Revision: Replaced the weekends/clocked-out ending, which any tired worker could say, with a router-specific picture: management-only access and the red blinking light every user has stared at. Tightened 'carried' to 'hauled' for the grievance.
-- Re-ran the entry; final output is 147 characters, verified at most 180.
-
-## Verification
-
-After the revision the entry was run once more and the output file read back: it prints the final line exactly as above, one line, punchline last.
+Both versions were run locally and the output file counted before choosing.
+The entrypoint was then rewritten cleanly and re-run: 147 characters again.
